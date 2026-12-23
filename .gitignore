@@ -4,3 +4,6 @@ dist/
 build/
 .astro/
 .env
+
+# Keep this book's working artwork out of the public repository.
+/books/The Missing Apple Cake Party/
